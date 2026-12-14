@@ -15,7 +15,7 @@ Junior Front-End Developer, studying at GoIT Fullstack. I build web apps with Re
 ## Featured projects
 - **NoteHub**: notes app built with Next.js. [Code](https://github.com/NazikViolin/09-auth) | [Demo](https://notehub-nazar.vercel.app)
 - **Wedding Photography**: website for a photographer. [Code](https://github.com/LionnoiL/wedding-photography) | [Demo](https://lionnoil.github.io/wedding-photography/)
-- **Organic Shop**: online shop website. [Code](https://github.com/dtaratuta13-create/Organic-shop) | [Demo](https://dtaratuta13-create.github.io/Organic-shop/)
+- **Organic Shop**: landing page for an organic shop. [Code](https://github.com/dtaratuta13-create/Organic-shop) | [Demo](https://dtaratuta13-create.github.io/Organic-shop/)
 
 ## Languages
 English: A1 (beginner) | Ukrainian: Native
