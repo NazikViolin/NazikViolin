@@ -13,7 +13,7 @@ Junior Front-End Developer, studying at GoIT Fullstack. I build web apps with Re
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 ## Featured projects
-- **NoteHub**: notes app built with Next.js. [Code](https://github.com/NazikViolin/09-auth) | [Demo](https://notehub-nazar.vercel.app)
+- **NoteHub**: notes app built with Next.js. [Code](https://github.com/NazikViolin/notehub) | [Demo](https://notehub-nazar.vercel.app)
 - **Wedding Photography**: website for a photographer. [Code](https://github.com/LionnoiL/wedding-photography) | [Demo](https://lionnoil.github.io/wedding-photography/)
 - **Organic Shop**: landing page for an organic shop. [Code](https://github.com/dtaratuta13-create/Organic-shop) | [Demo](https://dtaratuta13-create.github.io/Organic-shop/)
 
